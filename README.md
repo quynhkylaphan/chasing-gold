@@ -85,7 +85,7 @@ NCAA Division I outdoor track and field is the primary development pipeline for 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/chasing-gold.git
+   git clone https://github.com/quynhkylaphan/chasing-gold.git
    cd chasing-gold
    ```
 
@@ -123,7 +123,7 @@ chasing-gold/
 
 ## Team
 
-Built for MGT 3600: Sports Analytics
+This project was created for MGT 3600: Sports Analytics by me and two classmates, Emily and Aarchi.
 
 ## License
 
