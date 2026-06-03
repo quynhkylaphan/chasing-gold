@@ -6,8 +6,8 @@ A live interactive Shiny dashboard that identifies Olympic-ready athletes in NCA
 
 NCAA Division I outdoor track and field is the primary development pipeline for U.S. Olympic athletes, yet no centralized tool exists to measure how close collegiate athletes are to international competition. **Chasing Gold** fills that gap by computing two novel composite metrics:
 
-- **Pipeline Score** — captures an athlete's standing within the NCAA competitive landscape (rank quality, gap from leader, recency, class year)
-- **Olympic Readiness Score** — benchmarks each athlete directly against World Athletics "A" qualifying standards, incorporating multi-season development and career consistency
+- **Pipeline Score** - captures an athlete's standing within the NCAA competitive landscape (rank quality, gap from leader, recency, class year)
+- **Olympic Readiness Score** - benchmarks each athlete directly against World Athletics "A" qualifying standards, incorporating multi-season development and career consistency
 
 ## Live App
 
@@ -60,20 +60,20 @@ NCAA Division I outdoor track and field is the primary development pipeline for 
 
 ## Features
 
-- **Athlete Tracker** — Browse, filter, and export all 7,451 athletes with pipeline scores and tier classifications
-- **Olympic Candidate Board** — Deep-dive profile cards with readiness breakdowns, season-over-season progression charts, and school rankings by event
-- **Program View** — School-level rankings, gender mix analysis, and conference comparisons
-- **Data Notes** — Transparent documentation of data sources and methodology
-- **Live Data** — Scrapes TFRRS directly on first launch; caches results locally for instant subsequent loads
+- **Athlete Tracker** - Browse, filter, and export all 7,451 athletes with pipeline scores and tier classifications
+- **Olympic Candidate Board** - Deep-dive profile cards with readiness breakdowns, season-over-season progression charts, and school rankings by event
+- **Program View** - School-level rankings, gender mix analysis, and conference comparisons
+- **Data Notes** - Transparent documentation of data sources and methodology
+- **Live Data** - Scrapes TFRRS directly on first launch; caches results locally for instant subsequent loads
 
 ## Tech Stack
 
-- **R / Shiny** — application framework
-- **bslib** — UI theming (dark mode dashboard)
-- **rvest + httr2** — live web scraping from TFRRS
-- **plotly + ggplot2** — interactive visualizations
-- **DT** — interactive data tables with export
-- **dplyr / tidyr / purrr** — data wrangling
+- **R / Shiny** - application framework
+- **bslib** - UI theming (dark mode dashboard)
+- **rvest + httr2** - live web scraping from TFRRS
+- **plotly + ggplot2** - interactive visualizations
+- **DT** - interactive data tables with export
+- **dplyr / tidyr / purrr** - data wrangling
 
 ## Setup
 
