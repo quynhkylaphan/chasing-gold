@@ -1,4 +1,4 @@
-# 🏅 Chasing Gold: Collegiate Olympic Potential Index (COPI)
+# Chasing Gold: Collegiate Olympic Potential Index (COPI)
 
 A live interactive Shiny dashboard that identifies Olympic-ready athletes in NCAA Division I outdoor track and field by scraping real performance data from TFRRS and scoring every athlete's proximity to World Athletics qualifying standards.
 
